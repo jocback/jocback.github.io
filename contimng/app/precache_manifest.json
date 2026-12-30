@@ -141,8 +141,8 @@
     },
     {
       "url": "favicon.png",
-      "hash": "a62d3dee",
-      "size": 8893,
+      "hash": "ba78d6b8",
+      "size": 14663,
       "urlHashed": false
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "f0f6c923",
+      "hash": "7e515323",
       "size": 14893,
       "urlHashed": false
     },
@@ -171,32 +171,32 @@
     },
     {
       "url": "icons/Icon-192.png",
-      "hash": "d876819e",
-      "size": 49811,
+      "hash": "e91558f4",
+      "size": 55581,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-512.png",
-      "hash": "6112abfc",
-      "size": 298250,
+      "hash": "a3a0d4ce",
+      "size": 304020,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-192.png",
-      "hash": "6bfbcea9",
-      "size": 34643,
+      "hash": "7b641fad",
+      "size": 40413,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-512.png",
-      "hash": "234049c8",
-      "size": 202675,
+      "hash": "a140edb0",
+      "size": 208445,
       "urlHashed": false
     },
     {
       "url": "icons/apple-touch-icon.png",
-      "hash": "f8e38b31",
-      "size": 44305,
+      "hash": "00be5f75",
+      "size": 50075,
       "urlHashed": false
     },
     {
@@ -206,9 +206,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.f652caf9.js",
-      "hash": "f652caf9",
-      "size": 4118525,
+      "url": "main.dart.e5086a52.js",
+      "hash": "e5086a52",
+      "size": 4121958,
       "urlHashed": true
     },
     {
