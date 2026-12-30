@@ -1,6 +1,6 @@
 // 꿈꾸는콘티 PWA 서비스 워커 — 앱 파일을 미리 저장해서 인터넷이 없어도 열리게 한다.
-// 20261230234347 는 tool/build_web.sh 가 빌드할 때마다 바꿔 넣는다 (새 배포 감지용).
-const BUILD_ID = '20261230234347';
+// 20261231001232 는 tool/build_web.sh 가 빌드할 때마다 바꿔 넣는다 (새 배포 감지용).
+const BUILD_ID = '20261231001232';
 const APP_CACHE = 'conti-app-' + BUILD_ID;
 const RUNTIME_CACHE = 'conti-runtime'; // 구글 글꼴 등 외부 파일 (배포가 바뀌어도 유지)
 
@@ -52,6 +52,12 @@ self.addEventListener('fetch', (event) => {
 
   // 구글 글꼴(드문 한글·이모지): 한 번 받으면 저장해서 오프라인에서도 사용
   if (url.hostname === 'fonts.gstatic.com' || url.hostname === 'fonts.googleapis.com') {
+    event.respondWith(cacheFirst(req, RUNTIME_CACHE));
+    return;
+  }
+
+  // QR 스캔 라이브러리(zxing-wasm, 버전 고정 주소): 한 번 받으면 저장해서 오프라인에서도 사용
+  if (url.hostname === 'cdn.jsdelivr.net' && url.pathname.startsWith('/npm/zxing-wasm@')) {
     event.respondWith(cacheFirst(req, RUNTIME_CACHE));
     return;
   }
